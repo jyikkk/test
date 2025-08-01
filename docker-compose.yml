@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  web:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=development
+      - SECRET_KEY=devkey
+      - DATABASE_URL=mysql+pymysql://422636_group5:T9w%23zP3q%40L%21m8VxB2e%5EK@mysql-librarydcpegroup5.alwaysdata.net/librarydcpegroup5_db
