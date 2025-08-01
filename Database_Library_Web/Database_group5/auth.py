@@ -14,7 +14,7 @@ def load_user(user_id):
 def login():
     if request.method == 'POST':
         card_or_username = request.form['username']
-        password = request.form['password_hash']
+        password = request.form['password']
 
         user = User.query.filter(
             (User.username == card_or_username) | 
