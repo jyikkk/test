@@ -1,0 +1,6 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: library-config
+data:
+  DATABASE_URL: mysql+pymysql://422636_group5:T9w%23zP3q%40L%21m8VxB2e%5EK@mysql-librarydcpegroup5.alwaysdata.net/librarydcpegroup5_db

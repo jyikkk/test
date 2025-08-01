@@ -1,0 +1,8 @@
+flask
+flask_sqlalchemy
+flask_login
+pymysql
+gunicorn
+flask_wtf
+email-validator
+cryptography
